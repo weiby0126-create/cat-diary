@@ -1,0 +1,14 @@
+[railway]
+deploymentRegion = "us-east1"
+
+[build]
+builder = "docker"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "npm run start:prod"
+restartPolicyType = "ON_FAILURE"
+restartPolicyLimit = 10
+
+[settings]
+PORT = 8080
